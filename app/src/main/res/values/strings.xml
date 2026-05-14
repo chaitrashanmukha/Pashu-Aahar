@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pashu-Aahar</string>
+    <string name="app_tagline">Cattle nutrition planning with local feed ingredients.</string>
+    <string name="pregnant">Pregnant</string>
+    <string name="calculate_recipe">Calculate Feed Recipe</string>
+</resources>
